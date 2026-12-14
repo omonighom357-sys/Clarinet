@@ -1,0 +1,8 @@
+{
+  "name": "CMF Clotet Ventures — Clotet & Candela Claret",
+  "description": "Luxury storefront for Clotet home care products and Candela Claret devotional candles produced by the Claretian Missionaries, CMF West Nigeria Delegation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
